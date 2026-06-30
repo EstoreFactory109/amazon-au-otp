@@ -1,0 +1,12 @@
+{
+  "name": "amazon-au-otp",
+  "version": "1.0.0",
+  "description": "Amazon AU OTP Generator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "otplib": "^12.0.1"
+  }
+}
